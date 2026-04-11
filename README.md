@@ -12,7 +12,7 @@ I enjoy solving real-world problems through code and continuously learning new t
 * 🔭 Currently working on: *HealthCare+*
 * 🌱 Learning: *React / Node.js*
 * 💡 Interests: Web Development, AI,
-* 📫 Reach me at: *[ramjeerk7261@gmail.com](mailto:ramjeekumarrk7261@gmail.com)*
+* 📫 Reach me at: *[ramjeekumarrk7261@gmail.com](mailto:ramjeekumarrk7261@gmail.com)*
 
 ---
 
